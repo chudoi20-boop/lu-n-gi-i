@@ -1,0 +1,16 @@
+{
+  "name": "Huyền Học Tổng Hợp (Bản Đầy Đủ 15 Tab)",
+  "short_name": "Huyền Học",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6F1E7",
+  "theme_color": "#A62B22",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
