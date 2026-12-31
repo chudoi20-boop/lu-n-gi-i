@@ -1,0 +1,7 @@
+HUONG DAN CAI APP HUYEN HOC TONG HOP (DAY DU 15 TAB: TU VI 12 CUNG, BAT TU 4 TRU, CUU CUNG, BAT QUAI, MA Y THAN TUONG, CHI TAY, HUNG CAT NGAY/TUAN/THANG)
+1. IPHONE (PWA toan man hinh - KHONG dung file .apk):
+   - Keo tha thu muc 'www' len https://app.netlify.com/drop (15 giay mien phi).
+   - Mo link bang Safari tren iPhone -> bam Chia se -> 'Them vao Man hinh chinh'.
+2. ANDROID (.apk qua Capacitor):
+   - Chay: npm install && npx cap add android && npx cap sync android && npx cap open android
+   - Trong Android Studio chon Build -> Build APK(s).
